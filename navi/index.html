@@ -53,7 +53,7 @@ section{width:100%;max-width:380px;text-align:center}
 #closed.out>*:not(.gift){transition:opacity .35s;opacity:0}
 
 /* reveal */
-.stage{perspective:900px;margin:8px auto 0;width:256px;height:256px;position:relative}
+.stage{perspective:900px;margin:8px auto 0;width:min(88vw,350px);height:min(88vw,350px);position:relative}
 .halo{position:absolute;inset:-34px;border-radius:50%;
   background:conic-gradient(from 0deg,rgba(233,200,124,0),rgba(233,200,124,.55),rgba(233,200,124,0) 30%,rgba(233,200,124,.4) 55%,rgba(233,200,124,0) 80%);
   filter:blur(16px);animation:spin 9s linear infinite}
@@ -71,8 +71,8 @@ section{width:100%;max-width:380px;text-align:center}
 @keyframes shine{0%{transform:translateX(-110%)}38%,100%{transform:translateX(110%)}}
 .card.ping{animation:ping .45s}
 @keyframes ping{40%{scale:1.07}}
-#open.in .stage{animation:rise 1.25s cubic-bezier(.2,.85,.25,1) both}
-@keyframes rise{0%{transform:translateY(120px) scale(.15) rotate(-200deg);opacity:0}60%{opacity:1}100%{transform:none}}
+#open.in .stage{animation:rise 2.6s cubic-bezier(.2,.85,.25,1) both}
+@keyframes rise{0%{transform:translateY(120px) scale(.15) rotate(-200deg);opacity:0}30%{opacity:1}48%{transform:scale(.62)}62%{transform:scale(.62)}100%{transform:none}}
 .note{height:20px;margin:22px 0 0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);transition:opacity .2s}
 h2{font-family:Didot,"Bodoni 72","Playfair Display",Georgia,serif;font-weight:400;font-size:38px;margin:12px 0 0;letter-spacing:.01em}
 .msg{font-size:17px;line-height:1.55;margin:12px auto 0;max-width:330px;color:var(--ink)}
@@ -97,7 +97,7 @@ h2{font-family:Didot,"Bodoni 72","Playfair Display",Georgia,serif;font-weight:40
 .again{margin:22px 0 6px;background:none;border:1px solid rgba(233,200,124,.5);color:var(--gold);border-radius:99px;padding:10px 20px;
   font:inherit;font-size:12px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;opacity:0;transition:opacity 1s}
 .again.on{opacity:1}
-@media (max-height:700px){.stage{width:216px;height:216px}h2{font-size:32px}.msg{font-size:16px}.script{font-size:64px}.gift{margin-top:30px}}
+@media (max-height:700px){.stage{width:min(78vw,290px);height:min(78vw,290px)}h2{font-size:32px}.msg{font-size:16px}.script{font-size:64px}.gift{margin-top:30px}}
 </style></head>
 <body>
 <canvas id="fx"></canvas>
